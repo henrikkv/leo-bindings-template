@@ -1,0 +1,153 @@
+{
+  "modules": {},
+  "imports": {},
+  "stubs": {},
+  "program_scopes": {
+    "demo": {
+      "program_id": {
+        "name": {
+          "name": "demo",
+          "id": 0
+        },
+        "network": {
+          "name": "aleo",
+          "id": 1
+        }
+      },
+      "consts": [],
+      "structs": [],
+      "mappings": [],
+      "functions": [
+        [
+          "main",
+          {
+            "annotations": [],
+            "variant": "Transition",
+            "identifier": {
+              "name": "main",
+              "id": 6
+            },
+            "const_parameters": [],
+            "input": [
+              {
+                "identifier": {
+                  "name": "a",
+                  "id": 7
+                },
+                "mode": "Public",
+                "type_": {
+                  "Integer": "U32"
+                },
+                "id": 8
+              },
+              {
+                "identifier": {
+                  "name": "b",
+                  "id": 9
+                },
+                "mode": "None",
+                "type_": {
+                  "Integer": "U32"
+                },
+                "id": 10
+              }
+            ],
+            "output": [
+              {
+                "mode": "None",
+                "type_": {
+                  "Integer": "U32"
+                },
+                "id": 11
+              }
+            ],
+            "output_type": {
+              "Integer": "U32"
+            },
+            "block": {
+              "statements": [
+                {
+                  "Definition": {
+                    "place": {
+                      "Single": {
+                        "name": "c",
+                        "id": 12
+                      }
+                    },
+                    "type_": {
+                      "Integer": "U32"
+                    },
+                    "value": {
+                      "Binary": {
+                        "left": {
+                          "Path": {
+                            "qualifier": [],
+                            "identifier": {
+                              "name": "a",
+                              "id": 13
+                            },
+                            "absolute_path": null,
+                            "id": 14
+                          }
+                        },
+                        "right": {
+                          "Path": {
+                            "qualifier": [],
+                            "identifier": {
+                              "name": "b",
+                              "id": 15
+                            },
+                            "absolute_path": null,
+                            "id": 16
+                          }
+                        },
+                        "op": "Add",
+                        "id": 17
+                      }
+                    },
+                    "id": 18
+                  }
+                },
+                {
+                  "Return": {
+                    "expression": {
+                      "Path": {
+                        "qualifier": [],
+                        "identifier": {
+                          "name": "c",
+                          "id": 19
+                        },
+                        "absolute_path": null,
+                        "id": 20
+                      }
+                    },
+                    "id": 21
+                  }
+                }
+              ],
+              "id": 22
+            },
+            "id": 23
+          }
+        ]
+      ],
+      "constructor": {
+        "annotations": [
+          {
+            "identifier": {
+              "name": "noupgrade",
+              "id": 2
+            },
+            "map": {},
+            "id": 3
+          }
+        ],
+        "block": {
+          "statements": [],
+          "id": 4
+        },
+        "id": 5
+      }
+    }
+  }
+}

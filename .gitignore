@@ -1,0 +1,8 @@
+.env
+*.avm
+*.prover
+*.verifier
+/target
+outputs/*
+!outputs/
+!outputs/*.initial.json
